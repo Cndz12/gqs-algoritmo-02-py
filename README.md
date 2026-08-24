@@ -82,7 +82,7 @@ python3 main.py
 
 ---
 
-## 📺 Exemplo de execução
+## Exemplo de execução
 
 ### Exemplo 1
 
